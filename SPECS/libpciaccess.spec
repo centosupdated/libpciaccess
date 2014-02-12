@@ -3,7 +3,7 @@
 
 Name:           libpciaccess
 Version:        0.13.1
-Release:        3%{?dist}
+Release:        4.1%{?dist}
 Summary:        PCI access library
 
 Group:          System Environment/Libraries
@@ -67,6 +67,12 @@ rm -rf $RPM_BUILD_ROOT
 %{_libdir}/pkgconfig/pciaccess.pc
 
 %changelog
+* Wed Feb 12 2014 Adam Jackson <ajax@redhat.com> 0.13.1-4.1
+- Mass rebuild
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 0.13.1-4
+- Mass rebuild 2013-12-27
+
 * Thu Feb 14 2013 Fedora Release Engineering <rel-eng@lists.fedoraproject.org> - 0.13.1-3
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_19_Mass_Rebuild
 
